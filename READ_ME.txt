@@ -1,0 +1,1 @@
+A fluid flow simulation utilising the lattice Boltzmann methods. Using the turtle draw python file a new object can be constructed and used within the fluid simulation  to see how fluid flows over the object.
